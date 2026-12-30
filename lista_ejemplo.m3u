@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="rtve24h.es" tvg-name="24H Espana" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/24h_rtve_2008.svg/200px-24h_rtve_2008.svg.png" group-title="Noticias",RTVE 24 Horas Noticias (Espana)
+https://rtvelivestream.akamaized.net/rtvesec/24h/24h_main.m3u8
+
+#EXTINF:-1 tvg-id="france24.es" tvg-name="France 24 ES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/France_24_logo.svg/200px-France_24_logo.svg.png" group-title="Noticias",France 24 Espanol Noticias
+https://f24hls-i.akamaihd.net/hls/live/221193-b/F24_ES_LO_HLS/master_500.m3u8
+
+#EXTINF:-1 tvg-id="dw.es" tvg-name="DW Espanol" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/200px-Deutsche_Welle_symbol_2012.svg.png" group-title="Noticias",Deutsche Welle Espanol
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+
+#EXTINF:-1 tvg-id="bbb.demo" tvg-name="Big Buck Bunny" group-title="Cine y Series",Big Buck Bunny (HLS 720p HD)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="tos.demo" tvg-name="Tears of Steel" group-title="Cine y Series",Tears of Steel (HLS 1080p Full HD)
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+
+#EXTINF:-1 tvg-id="sintel.demo" tvg-name="Sintel Short" group-title="Animacion",Sintel Animation Film (HLS Multi-Bitrate)
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="blender.mp4" tvg-name="Blender Demo" group-title="Demostracion",Blender Open Movie Stream
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
